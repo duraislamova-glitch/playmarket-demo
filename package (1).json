@@ -1,0 +1,13 @@
+{
+  "name": "playmarket-fan-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend starter for an original demo marketplace",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
